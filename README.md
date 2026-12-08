@@ -5,7 +5,7 @@ setup with ./setup/setUp - you can pass "aftman add" or "rokit add" or "rokit ad
 How to modify rojo to allow for custom aliases: (required)
 
 1. In roblox studio, go into studio settings and enable "plugin debugging enabled". Restart studio.
-2. Then, open the "PluginDebugService" in your explorer. MAKE SURE YOU INSTALLED ROJO THROUGH THE COMMAND ROJO PLUGIN INSTALL, OR TRHOUGH THE VSCODE GUI. This will not work if you use the plugin found on the creator store.
+2. Then, open the "PluginDebugService" in your explorer. MAKE SURE YOU INSTALLED ROJO THROUGH THE COMMAND ROJO PLUGIN INSTALL, OR THROUGH THE VSCODE GUI. This will not work if you use the plugin found on the creator store.
 3. Go into "user_RojoManagedPlugin.rbxm" (or whatever your rojo is called)
 4. Go into Rojo\Packages\RbxDom\PropertyDescriptor
 5. Replace the entirety of PropertyDescriptor with the text in replace.txt
