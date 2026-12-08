@@ -13,7 +13,7 @@ How to modify rojo to allow for custom aliases: (required)
 You will need to repeat this from step 3 if you ever reinstall the plugin.
 You may need to delete existing files and resync them to apply changes to all files (this is a hack job so dont expect it to work well)
 
-reccomended stylua settings(.stylua.toml):
+reccomended stylua settings (.stylua.toml):
 call_parentheses = "Input" 
 column_width = 100
 syntax = "Luau"
